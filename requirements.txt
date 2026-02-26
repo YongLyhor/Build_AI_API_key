@@ -1,0 +1,9 @@
+openai
+python-dotenv
+numpy
+matplotlib
+pandas
+plotly
+tabulate
+tqdm
+streamlit
